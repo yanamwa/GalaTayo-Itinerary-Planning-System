@@ -27,6 +27,8 @@ The project uses Node.js 22+, NestJS, TypeORM, MySQL 8, bcrypt, JWT, Zod, Postma
 
    Put the generated value in `JWT_SECRET`. Enter your MySQL password in `DB_PASSWORD` and choose separate demo passwords for `DEMO_TRAVELER_PASSWORD` and `DEMO_ADMIN_PASSWORD`. Demo passwords require at least 12 characters and at most 72 UTF-8 bytes. Set the database port to match Workbench.
 
+   To use Gmail for the classroom demo, set `DEMO_TRAVELER_EMAIL` and `DEMO_ADMIN_EMAIL` to two aliases you control, such as the +traveler and +admin variants of your Gmail address. Keep them in your local `.env`. Gmail addresses are login identifiers for this local prototype, and the backend does not send mail.
+
 3. In the project directory, initialize and start the backend.
 
    ```powershell
@@ -34,9 +36,9 @@ The project uses Node.js 22+, NestJS, TypeORM, MySQL 8, bcrypt, JWT, Zod, Postma
    npm.cmd run start:dev
    ```
 
-   Setup imports [the SQL export](database/galatayo.sql), inserts a synthetic destination catalog and provisions `traveler@example.test` and `admin@example.test` with BCrypt hashes. Repeating setup preserves existing account passwords. The two `DEMO_*_PASSWORD` values can be removed from `.env` after provisioning if you do not need to rerun setup.
+   Setup imports [the SQL export](database/galatayo.sql), inserts a synthetic destination catalog and provisions the demo accounts with bcrypt hashes. If the optional email settings are blank, the defaults are `traveler@example.test` and `admin@example.test`. Rerun setup to switch an existing default demo account to its configured address while keeping its user ID, password and itineraries. For subsequent email changes, update your own profile through the PATCH endpoint and match the new address in `.env`. Keep the two `DEMO_*_PASSWORD` values available if you plan to rerun setup.
 
-4. Import [the Postman collection](postman/GalaTayo.postman_collection.json) in the desktop app. Set the local `travelerPassword` and `adminPassword` variables. Login requests capture `travelerToken`, `adminToken`, and user IDs. Create requests capture record IDs. The **Video demo** folder runs login, the five HTTP methods on one itinerary, and authorization and deletion checks. Its other two folders cover the profiles, catalog, preview and scheduled visits. Running the catalog folder adds synthetic rows.
+4. Import [the Postman collection](postman/GalaTayo.postman_collection.json) in the desktop app. Set the local `travelerPassword` and `adminPassword` variables. If you customized the emails, set the local `travelerEmail` and `adminEmail` variables to match `.env`. Login requests capture `travelerToken`, `adminToken`, and user IDs. Create requests capture record IDs. The **Video demo** folder runs login, the five HTTP methods on one itinerary, and authorization and deletion checks. Check the status, response body and response time after each request. Its other two folders cover the profiles, catalog, preview and scheduled visits. Running the catalog folder adds synthetic rows.
 
 The API defaults to `http://localhost:3000/api/v1` and binds to IPv4 loopback. After initial dependency installation and Postman setup, login, catalog reads, planning and CRUD operate locally. To enable local HTTPS, set `TLS_CERT_FILE` and `TLS_KEY_FILE`, trust the certificate in the client, and update `baseUrl` to HTTPS. The demonstration uses Postman as the client.
 

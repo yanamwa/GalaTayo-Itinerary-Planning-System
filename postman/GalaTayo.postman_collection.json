@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "GalaTayo | ITEC 116",
-    "description": "Import this collection and fill the local travelerPassword and adminPassword variables with the passwords set in .env. The requests capture JWTs and IDs. Run the folders in order or individually. Catalog writes add synthetic records. Clear saved local tokens before sharing any re-export.",
+    "description": "Set local travelerEmail and adminEmail if you configured custom demo addresses. Set local travelerPassword and adminPassword to the passwords in .env. The requests capture JWTs and IDs. Run the folders in order or individually. Catalog writes add synthetic records. Clear personal values and tokens before sharing a re-export.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "item": [
@@ -31,10 +31,10 @@
                 "login"
               ]
             },
-            "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+            "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+              "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -66,10 +66,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -111,10 +111,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -156,10 +156,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -1835,10 +1835,10 @@
                 "login"
               ]
             },
-            "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+            "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+              "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -1870,10 +1870,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -1915,10 +1915,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -1960,10 +1960,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -2022,10 +2022,10 @@
                 "login"
               ]
             },
-            "description": "Get a one-hour JWT. Fill the local adminPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+            "description": "Get a one-hour JWT. Check local adminEmail and adminPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"email\": \"admin@example.test\",\n  \"password\": \"{{adminPassword}}\"\n}",
+              "raw": "{\n  \"email\": \"{{adminEmail}}\",\n  \"password\": \"{{adminPassword}}\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -2057,10 +2057,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local adminPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local adminEmail and adminPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"admin@example.test\",\n  \"password\": \"{{adminPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{adminEmail}}\",\n  \"password\": \"{{adminPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -2102,10 +2102,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local adminPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local adminEmail and adminPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"admin@example.test\",\n  \"password\": \"{{adminPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{adminEmail}}\",\n  \"password\": \"{{adminPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -2147,10 +2147,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local adminPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local adminEmail and adminPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"admin@example.test\",\n  \"password\": \"{{adminPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{adminEmail}}\",\n  \"password\": \"{{adminPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -4255,10 +4255,10 @@
                 "login"
               ]
             },
-            "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+            "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+              "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -4290,10 +4290,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -4335,10 +4335,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -4380,10 +4380,10 @@
                     "login"
                   ]
                 },
-                "description": "Get a one-hour JWT. Fill the local travelerPassword value before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
+                "description": "Get a one-hour JWT. Check local travelerEmail and travelerPassword values before sending. Access: public / No Auth. Expected: 200 or 400, 401. IDs are positive integers. Send raw application/json.",
                 "body": {
                   "mode": "raw",
-                  "raw": "{\n  \"email\": \"traveler@example.test\",\n  \"password\": \"{{travelerPassword}}\"\n}",
+                  "raw": "{\n  \"email\": \"{{travelerEmail}}\",\n  \"password\": \"{{travelerPassword}}\"\n}",
                   "options": {
                     "raw": {
                       "language": "json"
@@ -7005,6 +7005,14 @@
     {
       "key": "detailId",
       "value": ""
+    },
+    {
+      "key": "travelerEmail",
+      "value": "traveler@example.test"
+    },
+    {
+      "key": "adminEmail",
+      "value": "admin@example.test"
     }
   ]
 }

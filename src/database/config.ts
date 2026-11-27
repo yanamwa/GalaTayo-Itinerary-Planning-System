@@ -17,6 +17,8 @@ export const database: MysqlConnectionOptions = {
 };
 
 export const demoAccounts = [
-  { email: 'traveler@example.test', username: 'demo_traveler', fullName: 'Demo Traveler', role: 'traveler', passwordKey: 'DEMO_TRAVELER_PASSWORD' },
-  { email: 'admin@example.test', username: 'demo_admin', fullName: 'Demo Admin', role: 'admin', passwordKey: 'DEMO_ADMIN_PASSWORD' },
+  { defaultEmail: 'traveler@example.test', username: 'demo_traveler', fullName: 'Demo Traveler', role: 'traveler',
+    emailKey: 'DEMO_TRAVELER_EMAIL', passwordKey: 'DEMO_TRAVELER_PASSWORD' },
+  { defaultEmail: 'admin@example.test', username: 'demo_admin', fullName: 'Demo Admin', role: 'admin',
+    emailKey: 'DEMO_ADMIN_EMAIL', passwordKey: 'DEMO_ADMIN_PASSWORD' },
 ] as const;
