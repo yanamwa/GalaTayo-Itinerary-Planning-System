@@ -19,7 +19,14 @@ const detailFields = z.strictObject({
   notes: text(500).nullable(),
 });
 
-export const detailInput = detailFields.extend({ notes: detailFields.shape.notes.default(null) });
+export const detailInput = z.preprocess(body => {
+  if (!body || typeof body !== 'object' || Array.isArray(body) ||
+      !Object.hasOwn(body, 'destination') || Object.hasOwn(body, 'destinationId')) {
+    return body;
+  }
+  const { destination, ...fields } = body as Record<string, unknown>;
+  return { ...fields, destinationId: destination };
+}, detailFields.extend({ notes: detailFields.shape.notes.default(null) }));
 export const detailPatch = detailFields.partial().refine(nonempty, 'Send at least one editable field');
 
 export const previewInput = tripInput.omit({ itineraryName: true }).extend({
