@@ -6,6 +6,7 @@ The project uses Node.js 22+, NestJS, TypeORM, MySQL 8, bcrypt, JWT, Zod, Postma
 
 - [Final project documentation (PDF)](docs/Final-Project-Documentation.pdf)
 - [Editable final documentation (Word)](docs/Final-Project-Documentation.docx)
+- [Postman and MySQL testing guide](docs/API-TESTING.md)
 
 ## If you used MediConnect
 
