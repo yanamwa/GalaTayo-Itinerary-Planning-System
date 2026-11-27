@@ -4,6 +4,9 @@
 
 The project uses Node.js 22+, NestJS, TypeORM, MySQL 8, bcrypt, JWT, Zod, Postman and Git. GitHub is the submission destination.
 
+- [Final project documentation (PDF)](docs/Final-Project-Documentation.pdf)
+- [Editable final documentation (Word)](docs/Final-Project-Documentation.docx)
+
 ## If you used MediConnect
 
 The backend follows the same Controller → Service → Repository → TypeORM → MySQL flow. For the five-method Postman demo, use a GalaTayo itinerary the same way you used an appointment in MediConnect. Sign in to get the bearer token, then reuse the ID from POST for GET, PUT, PATCH and DELETE. GalaTayo puts the backend at the project root and uses `http://localhost:3000/api/v1` for its API. Start MySQL separately before running the backend.
