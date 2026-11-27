@@ -4,6 +4,10 @@
 
 The project uses Node.js 22+, NestJS, TypeORM, MySQL 8, bcrypt, JWT, Zod, Postman and Git. GitHub is the submission destination.
 
+## If you used MediConnect
+
+The backend follows the same Controller → Service → Repository → TypeORM → MySQL flow. For the five-method Postman demo, use a GalaTayo itinerary the same way you used an appointment in MediConnect. Sign in to get the bearer token, then reuse the ID from POST for GET, PUT, PATCH and DELETE. GalaTayo puts the backend at the project root and uses `http://localhost:3000/api/v1` for its API. Start MySQL separately before running the backend.
+
 ## Local setup
 
 1. Start MySQL 8. In Workbench, connect as a local database administrator and execute the following statements. Replace the placeholder with a new local password.
@@ -35,6 +39,8 @@ The project uses Node.js 22+, NestJS, TypeORM, MySQL 8, bcrypt, JWT, Zod, Postma
    npm.cmd run db:setup
    npm.cmd run start:dev
    ```
+
+   `npm.cmd run dev` is also available as an alias for `start:dev`.
 
    Setup imports [the SQL export](database/galatayo.sql), inserts a synthetic destination catalog and provisions the demo accounts with bcrypt hashes. If the optional email settings are blank, the defaults are `traveler@example.test` and `admin@example.test`. Rerun setup to switch an existing default demo account to its configured address while keeping its user ID, password and itineraries. For subsequent email changes, update your own profile through the PATCH endpoint and match the new address in `.env`. Keep the two `DEMO_*_PASSWORD` values available if you plan to rerun setup.
 
