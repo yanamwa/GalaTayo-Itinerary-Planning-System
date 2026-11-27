@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.local/
+.pdf-review/
+*.log
+*.pem
+*.key
+coverage/
