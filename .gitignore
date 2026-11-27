@@ -3,6 +3,9 @@ dist/
 .env*
 !.env.example
 .local/
+.postman/
+postman/globals/
+postman/collections/GalaTayo - ITEC 116/
 .pdf-review/
 *.log
 *.pem
