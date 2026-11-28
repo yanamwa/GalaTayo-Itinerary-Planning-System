@@ -88,8 +88,6 @@ FROM galatayo.itineraries
 WHERE itineraryId = 14;
 ```
 
-Run the query once after PATCH and once after DELETE. After PATCH, expect one row with `Cavite Weekend Full Update` and a budget of `700.00`. After DELETE, expect zero rows. Use the same ID for both queries.
-
 ## Run the other collection folders
 
 | Folder | What to check |
